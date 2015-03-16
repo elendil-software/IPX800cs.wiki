@@ -22,8 +22,7 @@ It provide two methods :
 
 and (if you know the firmware version)
 
-    public static IIPX800 GetInstanceForVersion(string ip, ushort port, System.Version firmwareVersion, string user = "",
-string pass = "")
+    public static IIPX800 GetInstanceForVersion(string ip, ushort port, System.Version firmwareVersion, string user = "", string pass = "")
 
 ## Usage examples 
 
